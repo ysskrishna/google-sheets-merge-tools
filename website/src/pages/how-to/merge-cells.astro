@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { siteBasePath } from '../../paths';
+
+const site = 'https://ysskrishna.github.io/google-sheets-merge-tools';
+const pageUrl = `${site}/how-to/merge-cells.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.jpg`;
+const marketplaceUrl =
+  'https://workspace.google.com/marketplace/app/merge_tools_power_merge_unmerge/317626528906';
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Merge Tools',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to merge cells in Google Sheets without losing data',
+      description:
+        'Merge cells in Google Sheets and keep all of their text with the Merge Tools add-on, by joining values with a separator, and unmerge while filling the value back into every cell.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: { '@type': 'HowToTool', name: 'Merge Tools add-on for Google Sheets' },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Select the cells',
+          text: 'Select the range of cells you want to merge.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Open the sidebar',
+          text: 'Open Extensions > Merge Tools and choose start. The Merge Tools sidebar opens.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Choose Concat',
+          text: 'Open the Concat tab and pick a Direction: vertical merges down columns, horizontal merges across rows.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 4,
+          name: 'Pick a separator',
+          text: 'Choose a separator: Comma, Newline, Semicolon, Pipe, Dash, or Custom. Trim whitespace from each value and Skip empty cells are on by default; turn them off to keep spaces or empty entries.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 5,
+          name: 'Concatenate and merge',
+          text: 'Click Concatenate & Merge. The text of every cell is joined into the merged cell, so nothing is dropped.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to merge cells in Google Sheets without losing data"
+  description="Merge cells in Google Sheets and keep all of the text with Merge Tools, which joins values with a separator, and unmerge while filling the value back into every cell."
+  canonical={pageUrl}
+  navKey="how-to-merge-cells"
+  mainClass="site-main--inner"
+  ogTitle="How to merge cells in Google Sheets without losing data"
+  ogDescription="Merge cells in Google Sheets and keep all the text, then unmerge and fill the value back into every cell."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to merge cells in Google Sheets without losing data</h1>
+
+  <p>
+    Google Sheets' built-in Merge cells keeps only the top-left value. Merge Tools, a free add-on I built, merges
+    ranges by group size or repeated values, or joins cell text with a separator so nothing is lost, and it can
+    unmerge while filling the value back into every cell.
+  </p>
+
+  <h2>The problem with Format &gt; Merge cells</h2>
+  <p>
+    When you select several cells with text and use <strong>Format &gt; Merge cells</strong>, Google Sheets warns
+    that only the top-left value is kept. The text in every other cell is deleted. Undo brings it back, but there
+    is no built-in way to merge and keep it all.
+  </p>
+
+  <h2>Steps: merge and keep all the text</h2>
+  <ol>
+    <li>Select the range of cells you want to merge.</li>
+    <li>Open <strong>Extensions &gt; Merge Tools</strong> and choose <strong>start</strong>. The Merge Tools sidebar opens.</li>
+    <li>
+      Open the <strong>Concat</strong> tab and pick a <strong>Direction</strong>: vertical merges down columns,
+      horizontal merges across rows.
+    </li>
+    <li>
+      Choose a separator: Comma, Newline, Semicolon, Pipe, Dash, or Custom.
+      <strong>Trim whitespace from each value</strong> and <strong>Skip empty cells</strong> are on by default;
+      turn them off to keep spaces or empty entries.
+    </li>
+    <li>
+      Click <strong>Concatenate &amp; Merge</strong>. The text of every cell is joined into the merged cell, so
+      nothing is dropped.
+    </li>
+  </ol>
+
+  <p>
+    The other tabs cover different cases: <strong>Every N</strong> merges fixed-size groups, and
+    <strong>By Value</strong> merges repeated values. They merge cells without joining text, so use Concat when
+    every cell holds something you want to keep.
+  </p>
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/4.jpg`}
+      alt="Merge Tools sidebar showing the Concat tab with Direction, Separator, and Concatenate & Merge"
+      width="2160"
+      height="3840"
+      loading="lazy"
+    />
+    <figcaption>The Concat tab in the Merge Tools sidebar.</figcaption>
+  </figure>
+
+  <h2>Unmerge and keep the data</h2>
+  <ol>
+    <li>Select the range that contains merged cells.</li>
+    <li>Open <strong>Extensions &gt; Merge Tools</strong> and choose <strong>start</strong>, then open the <strong>Unmerge</strong> tab.</li>
+    <li>Under Advanced options, turn on <strong>Copy merged value to every cell</strong>.</li>
+    <li>Click <strong>Unmerge</strong>. The value is filled back into every cell that was part of the merge.</li>
+  </ol>
+
+  <h2>Install Merge Tools</h2>
+  <p>
+    <a href={marketplaceUrl} rel="noopener noreferrer">Install Merge Tools from the Google Workspace Marketplace</a>.
+    It is free. See the <a href="../">Merge Tools home page</a> for all features.
+  </p>
+</BaseLayout>
+
+<style>
+  .how-to-figure {
+    margin: 1.5rem 0;
+    max-width: 22rem;
+  }
+
+  .how-to-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+</style>
