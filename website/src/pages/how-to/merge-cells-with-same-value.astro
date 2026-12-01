@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InstallLink from '../../components/InstallLink.astro';
+import { siteBasePath } from '../../paths';
+import { marketplaceUrl } from '../../links';
+
+const site = 'https://ysskrishna.github.io/google-sheets-merge-tools';
+const pageUrl = `${site}/how-to/merge-cells-with-same-value.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.jpg`;
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Merge Tools',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to merge cells with the same value in Google Sheets',
+      description:
+        'Merge runs of cells that repeat the same value in Google Sheets into one cell each, in one pass, with the Merge Tools add-on.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Merge Tools add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Select the range',
+          text: 'Select the cells that hold the repeated values, such as a Region or Category column.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Open the By Value tab',
+          text: 'Open Extensions > Merge Tools and choose start, then open the By Value tab.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Set direction and mode',
+          text: 'Set Direction to Vertical - merge down columns and Mode to Merge repeated values. To make every column follow the first column, set Group by to All columns follow the first.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 4,
+          name: 'Apply the merge',
+          text: 'Click Apply Merge. Each run of matching cells becomes one merged cell.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to merge cells with the same value in Google Sheets"
+  description="Merge cells that repeat the same value in Google Sheets into one cell per group, down a whole column in one click, without merging each block by hand."
+  canonical={pageUrl}
+  navKey="how-to-merge-cells-with-same-value"
+  mainClass="site-main--inner"
+  ogTitle="How to merge cells with the same value in Google Sheets"
+  ogDescription="Merge every run of repeated values in a column into one cell, in one pass, with a free add-on."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to merge cells with the same value in Google Sheets</h1>
+
+  <p>
+    Google Sheets can only merge the block you select, so a column like Region or Category means selecting and merging
+    every group by hand. Merge Tools, a free add-on I built, finds each run of cells with the same value next to each
+    other and merges them in one pass. Blank cells are never merged.
+  </p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Select the cells that hold the repeated values, such as a Region or Category column.</li>
+    <li>
+      Open <strong>Extensions &gt; Merge Tools</strong> and choose <strong>start</strong>, then open the
+      <strong>By Value</strong> tab.
+    </li>
+    <li>
+      Set <strong>Direction</strong> to <strong>Vertical - merge down columns</strong> and <strong>Mode</strong> to
+      <strong>Merge repeated values</strong>. To make the other columns follow the first one, open
+      <strong>Advanced options</strong> and set <strong>Group by</strong> to
+      <strong>All columns follow the first</strong>.
+    </li>
+    <li>Click <strong>Apply Merge</strong>. Each run of matching cells becomes one merged cell.</li>
+  </ol>
+
+  <InstallLink />
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/2.jpg`}
+      alt="Merge Tools sidebar on the By Value tab with Direction, Mode set to Merge repeated values, Alignment, Group by, and the Apply Merge button"
+      width="2160"
+      height="3840"
+      loading="lazy"
+    />
+    <figcaption>The By Value tab in the Merge Tools sidebar.</figcaption>
+  </figure>
+</BaseLayout>
+
+<style>
+  .how-to-figure {
+    margin: 1.5rem 0;
+    max-width: 22rem;
+  }
+
+  .how-to-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+</style>
