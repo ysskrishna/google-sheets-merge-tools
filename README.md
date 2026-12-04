@@ -1,6 +1,6 @@
 # Merge Tools for Google Sheets
 
-[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/merge_tools/317626528906) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-merge-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/59-google-sheets-merge-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Merge Tools — Examples Workbook](https://img.shields.io/badge/Merge%20Tools%20%E2%80%94%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453) [![Merge Tools blog](https://img.shields.io/badge/Merge%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
+[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/merge_tools/317626528906) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-merge-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/59-google-sheets-merge-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Merge Tools - Examples Workbook](https://img.shields.io/badge/Merge%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453) [![Merge Tools blog](https://img.shields.io/badge/Merge%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
 Merge Tools is a powerful yet simple Google Sheets add-on that saves you hours of tedious manual work. Whether you need to merge cells by fixed group size, by repeated values, combine multiple cells with separators, or cleanly unmerge cells while preserving data, Merge Tools does it all from an intuitive sidebar.
 
@@ -15,14 +15,14 @@ Merge your selection into fixed-size groups along rows or columns.
 
 ### 2. Merge By Value
 
-Smart merging based on cell content — ideal for grouping repeated cells.
+Smart merging based on cell content - ideal for grouping repeated cells.
 
 - **Merge repeated values:** Automatically detect and merge consecutive cells with the same value (vertically or horizontally).
 - **Merge value with empty cells:** Extend a value across adjacent blank cells until the next non-empty cell.
 
 **Advanced grouping:**
-- *Each column on its own* — Every column decides its merge pattern independently. 
-- *All columns follow the first* — The first column sets the merge pattern, and all other columns mirror it exactly.
+- *Each column on its own* - Every column decides its merge pattern independently. 
+- *All columns follow the first* - The first column sets the merge pattern, and all other columns mirror it exactly.
 
 ### 3. Unmerge
 
@@ -35,8 +35,8 @@ Quickly split merged cells in your selection.
 Combine multiple cell values into one cell with your chosen separator, then merge them.
 
 - **Separators**: Comma, semicolon, pipe (|), dash, newline, or any custom character.
-- **Trim whitespace** — Clean extra spaces from each value before joining.
-- **Skip empty cells** — Prevent blank cells from creating unwanted gaps.
+- **Trim whitespace** - Clean extra spaces from each value before joining.
+- **Skip empty cells** - Prevent blank cells from creating unwanted gaps.
 
 **Common Merge Options**
 
@@ -50,7 +50,7 @@ Combine multiple cell values into one cell with your chosen separator, then merg
 - Clean, professional-looking results with minimal effort
 - Works directly inside Google Sheets with a simple sidebar interface
 
-## [Merge Tools — Examples Workbook](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453)
+## [Merge Tools - Examples Workbook](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453)
 
 A public Google Sheet demonstrates each mode with a real **Before → After** layout.
 
@@ -66,7 +66,7 @@ A public Google Sheet demonstrates each mode with a real **Before → After** la
 | `Concat_Vertical` | Combines cell values down each column into a single comma-separated string, then merges |
 | `Concat_Horizontal` | Combines cell values across each row into a single delimited string, then merges |
 
-**Tip:** Each example uses a selected **range** (multiple rows and/or columns), not a single row only—select a similar area in your own sheet when reproducing the behavior.
+**Tip:** Each example uses a selected **range** (multiple rows and/or columns), not a single row only - select a similar area in your own sheet when reproducing the behavior.
 
 
 ## Screenshots
@@ -113,6 +113,6 @@ If you find this project helpful:
   <a href="https://www.ysskrishna.space/products/59-google-sheets-merge-tools">Product page</a> •
   <a href="https://www.ysskrishna.space/products?category=google-workspace-add-ons">More Google Workspace add-ons</a> •
   <a href="https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools">Merge Tools blog</a> •
-  <a href="https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453">Merge Tools — Examples Workbook</a> •
+  <a href="https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453">Merge Tools - Examples Workbook</a> •
   <a href="https://github.com/ysskrishna/google-sheets-merge-tools/issues">Report Issues</a>
 </p>
