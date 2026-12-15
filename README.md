@@ -1,8 +1,10 @@
-# Merge Tools for Google Sheets
+# Merge Tools - Merge Cells, Unmerge & Combine Rows
 
-[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/merge_tools/317626528906) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-merge-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/59-google-sheets-merge-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Merge Tools - Examples Workbook](https://img.shields.io/badge/Merge%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453) [![Merge Tools blog](https://img.shields.io/badge/Merge%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
+[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/merge_tools_merge_cells_unmerge_combine/317626528906) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-merge-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/google-sheets-merge-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Merge Tools - Examples Workbook](https://img.shields.io/badge/Merge%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453) [![Merge Tools blog](https://img.shields.io/badge/Merge%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
-Merge Tools is a powerful yet simple Google Sheets add-on that saves you hours of tedious manual work. Whether you need to merge cells by fixed group size, by repeated values, combine multiple cells with separators, or cleanly unmerge cells while preserving data, Merge Tools does it all from an intuitive sidebar.
+Merge and unmerge cells in bulk in Google Sheets™: merge by group size or matching values, concatenate cells with a separator, combine duplicate rows, and fill cells when you unmerge.
+
+Select a range, open the sidebar from the Extensions menu, and pick a mode.
 
 ## Key Features
 
@@ -38,6 +40,14 @@ Combine multiple cell values into one cell with your chosen separator, then merg
 - **Trim whitespace** - Clean extra spaces from each value before joining.
 - **Skip empty cells** - Prevent blank cells from creating unwanted gaps.
 
+### 5. Combine Duplicate Rows
+
+Turn rows that share the same key into one row.
+
+- **Per column:** For each other column choose Join (list every value), Sum, Count, or First value.
+- **Options:** Drop repeated values when joining, and choose whether upper and lower case count as the same key.
+- **Safe output:** The result goes to a new tab, and your data stays as it is.
+
 **Common Merge Options**
 
 - **Direction:** Work **vertically** (down columns) or **horizontally** (across rows).
@@ -46,7 +56,6 @@ Combine multiple cell values into one cell with your chosen separator, then merg
 
 ## Why users love Merge Tools?
 - Saves significant time on repetitive formatting tasks
-- Preserves data integrity
 - Clean, professional-looking results with minimal effort
 - Works directly inside Google Sheets with a simple sidebar interface
 
@@ -108,9 +117,9 @@ If you find this project helpful:
   <a href="https://github.com/ysskrishna">Author's GitHub</a> •
   <a href="https://linkedin.com/in/ysskrishna">Author's LinkedIn</a> •
   <a href="https://ysskrishna.space">Author's site</a> •
-  <a href="https://workspace.google.com/marketplace/app/merge_tools/317626528906">Add to Google Sheets</a> •
+  <a href="https://workspace.google.com/marketplace/app/merge_tools_merge_cells_unmerge_combine/317626528906">Add to Google Sheets</a> •
   <a href="https://ysskrishna.github.io/google-sheets-merge-tools/">Documentation</a> •
-  <a href="https://www.ysskrishna.space/products/59-google-sheets-merge-tools">Product page</a> •
+  <a href="https://www.ysskrishna.space/products/google-sheets-merge-tools">Product page</a> •
   <a href="https://www.ysskrishna.space/products?category=google-workspace-add-ons">More Google Workspace add-ons</a> •
   <a href="https://www.ysskrishna.space/blog/tag/google-sheets-merge-tools">Merge Tools blog</a> •
   <a href="https://docs.google.com/spreadsheets/d/10Nn5sSyi84XuD_TqrhX-jOcTBQBuQLZO4RbJDzLHvhI/edit?gid=49837453#gid=49837453">Merge Tools - Examples Workbook</a> •

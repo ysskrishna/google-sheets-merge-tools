@@ -1,1 +1,1 @@
-export const marketplaceUrl = 'https://workspace.google.com/marketplace/app/merge_tools_power_merge_unmerge/317626528906';
+export const marketplaceUrl = 'https://workspace.google.com/marketplace/app/merge_tools_merge_cells_unmerge_combine/317626528906';
